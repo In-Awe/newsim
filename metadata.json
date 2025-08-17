@@ -1,0 +1,5 @@
+{
+  "name": "HFT Simulation with Online Learning",
+  "description": "A web-based simulator for high-frequency trading strategies, featuring per-asset online learning models with reward-based feedback. Upload historical market data, run backtests, and visualize equity curves and trade performance.",
+  "requestFramePermissions": []
+}
